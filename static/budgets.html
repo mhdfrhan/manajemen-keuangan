@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>KelolaKu - Budget</title><link rel="stylesheet" href="style.css"/></head>
+<body data-page="budgets">
+<div class="app-shell"><aside class="sidebar card"><h1>KelolaKu</h1><nav><a class="nav" href="/dashboard.html">Dashboard</a><a class="nav" href="/transactions.html">Transaksi</a><a class="nav active" href="/budgets.html">Budget</a><a class="nav" href="/goals.html">Goals</a></nav></aside>
+<main class="content"><header class="top card"><h2>Perencanaan Budget</h2></header>
+<section class="two-col"><article class="card"><h3>Tambah / Update Budget</h3><form id="budgetForm" class="form-grid"><input name="category" placeholder="Kategori" required/><input type="number" min="1" name="limit" placeholder="Limit" required/><button class="btn primary" type="submit">Simpan Budget</button></form></article><article class="card"><h3>Status Budget</h3><div id="budgetList" class="list"></div></article></section></main></div>
+<script src="app.js"></script>
+</body></html>

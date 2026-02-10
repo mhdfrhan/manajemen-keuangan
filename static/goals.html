@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>KelolaKu - Goals</title><link rel="stylesheet" href="style.css"/></head>
+<body data-page="goals">
+<div class="app-shell"><aside class="sidebar card"><h1>KelolaKu</h1><nav><a class="nav" href="/dashboard.html">Dashboard</a><a class="nav" href="/transactions.html">Transaksi</a><a class="nav" href="/budgets.html">Budget</a><a class="nav active" href="/goals.html">Goals</a></nav></aside>
+<main class="content"><header class="top card"><h2>Goal Keuangan</h2></header>
+<section class="two-col"><article class="card"><h3>Tambah Goal</h3><form id="goalForm" class="form-grid"><input name="name" placeholder="Nama goal" required/><input name="target" type="number" min="1" placeholder="Target" required/><input name="current" type="number" min="0" placeholder="Progres saat ini" required/><input name="targetDate" type="date" required/><input name="description" placeholder="Deskripsi"/><button class="btn primary" type="submit">Simpan Goal</button></form></article><article class="card"><h3>Daftar Goal</h3><div id="goalsList" class="list"></div></article></section></main></div>
+<script src="app.js"></script>
+</body></html>

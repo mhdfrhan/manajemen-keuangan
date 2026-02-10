@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>KelolaKu - Transaksi</title><link rel="stylesheet" href="style.css"/></head>
+<body data-page="transactions">
+<div class="app-shell"><aside class="sidebar card"><h1>KelolaKu</h1><nav><a class="nav" href="/dashboard.html">Dashboard</a><a class="nav active" href="/transactions.html">Transaksi</a><a class="nav" href="/budgets.html">Budget</a><a class="nav" href="/goals.html">Goals</a></nav></aside>
+<main class="content"><header class="top card"><h2>Manajemen Transaksi</h2></header>
+<section class="two-col"><article class="card"><h3>Tambah Transaksi</h3><form id="txForm" class="form-grid"><select name="type" required><option value="income">Pemasukan</option><option value="expense">Pengeluaran</option></select><input name="category" placeholder="Kategori" required/><input name="description" placeholder="Deskripsi" required/><input type="number" min="1" name="amount" placeholder="Jumlah" required/><input type="date" name="date" required/><button class="btn primary" type="submit">Simpan</button></form></article>
+<article class="card"><h3>Riwayat Transaksi</h3><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Tipe</th><th>Kategori</th><th>Deskripsi</th><th>Jumlah</th><th>Aksi</th></tr></thead><tbody id="txBody"></tbody></table></div></article></section></main></div>
+<div id="confirmModal" class="modal hidden"><div class="card modal-box"><h3 id="modalTitle"></h3><p id="modalMsg"></p><div class="row-right"><button id="cancelModal" class="btn">Batal</button><button id="confirmModalBtn" class="btn danger">Lanjutkan</button></div></div></div>
+<script src="app.js"></script>
+</body></html>
