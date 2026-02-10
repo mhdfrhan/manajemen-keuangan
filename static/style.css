@@ -1,0 +1,16 @@
+:root{--bg:#f5f7ff;--card:#ffffff;--text:#223055;--muted:#7183a6;--primary:#6f8eff;--soft:#e8eeff;--danger:#f16a78;--border:#e6ecfb}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:radial-gradient(circle at top,#eef3ff,transparent 35%),var(--bg);color:var(--text)}
+.app-shell{display:grid;grid-template-columns:240px 1fr;gap:1rem;max-width:1320px;margin:1rem auto;padding:0 1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;box-shadow:0 10px 24px rgba(89,114,167,.08)}
+.sidebar{padding:1.2rem;min-height:92vh;position:sticky;top:1rem}.sidebar h1{font-size:1.4rem}.nav{display:block;text-decoration:none;color:var(--muted);padding:.75rem;border-radius:12px;margin:.35rem 0}.nav.active,.nav:hover{background:var(--soft);color:var(--primary);font-weight:600}
+.content{display:grid;gap:1rem}.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem}.top h2{margin:0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}.kpis .card{padding:1rem}.kpis h3{margin:.35rem 0 0}.kpis span{color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.two-col .card{padding:1rem}
+.form-grid{display:grid;gap:.6rem}input,select,button{font:inherit;padding:.68rem .75rem;border:1px solid #dbe3f6;border-radius:12px}
+.btn{cursor:pointer;background:#fff}.btn.primary{background:linear-gradient(135deg,#6f8eff,#91b2ff);color:#fff;border:none}.btn.danger{background:var(--danger);color:#fff;border:none}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse}th,td{padding:.55rem;border-bottom:1px solid #edf1fb;text-align:left}
+.badge{padding:.1rem .45rem;border-radius:999px;font-size:.75rem}.income{background:#ddf8e7;color:#168c47}.expense{background:#ffe5ea;color:#c93f60}
+.list{display:grid;gap:.5rem}.item{background:#f8faff;border:1px solid var(--border);padding:.7rem;border-radius:12px}.muted{color:var(--muted)}
+.progress{height:8px;background:#e8eeff;border-radius:999px;overflow:hidden;margin-top:.35rem}.progress span{height:100%;display:block;background:linear-gradient(90deg,#6f8eff,#72dec8)}
+.modal{position:fixed;inset:0;background:rgba(34,48,85,.24);display:flex;align-items:center;justify-content:center}.hidden{display:none}.modal-box{width:min(430px,92%);padding:1rem}.row-right{display:flex;gap:.5rem;justify-content:flex-end}
+@media (max-width:990px){.app-shell{grid-template-columns:1fr}.sidebar{min-height:auto;position:static}.kpis{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}}
